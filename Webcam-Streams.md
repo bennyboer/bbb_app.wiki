@@ -25,7 +25,7 @@ a["{
 "type":"video",
 "cameraId":"<STREAM_ID>",
 "role":"viewer",
-"sdpOffer":"",
+"sdpOffer":"SDP offer string",
 "meetingId":"<MEETING_ID>",
 "voiceBridge":"12345",
 "userId":"xxx",
@@ -36,6 +36,17 @@ a["{
 ```
 
 ### startResponse
+
+```
+{
+"connectionId":123,
+"type":"video",
+"role":"viewer",
+"id":"startResponse",
+"cameraId":"<STREAM_ID>",
+"sdpAnswer":"SDP answer string"
+}
+```
 
 ### playStart
 
