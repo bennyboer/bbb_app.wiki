@@ -4,4 +4,4 @@ In this wiki we provide an API documentation for the BBB Server. We created this
 
 ## Contents
 
-- [Webcam streams](https://github.com/bennyboer/bbb_app/wiki/Webcam-Streams)
+- [Webcam Streams](https://github.com/bennyboer/bbb_app/wiki/Webcam-Streams)
