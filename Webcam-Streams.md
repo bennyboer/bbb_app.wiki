@@ -37,7 +37,7 @@ a["{
 
 ### startResponse
 
-```
+```json
 {
 "connectionId":123,
 "type":"video",
@@ -50,7 +50,7 @@ a["{
 
 ### playStart
 
-```
+```json
 {
 "connectionId":123,
 "type":"video",
