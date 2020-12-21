@@ -50,6 +50,16 @@ a["{
 
 ### playStart
 
+````
+{
+"connectionId":123,
+"type":"video",
+"role":"viewer",
+"id":"playStart",
+"cameraId":"<STREAM_ID>"
+}
+```
+
 # Outgoing Webcam Streams
 
 ## Overview
