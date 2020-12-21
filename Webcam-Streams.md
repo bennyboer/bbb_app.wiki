@@ -50,7 +50,7 @@ a["{
 
 ### playStart
 
-````
+```
 {
 "connectionId":123,
 "type":"video",
