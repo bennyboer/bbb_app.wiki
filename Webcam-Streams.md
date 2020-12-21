@@ -8,7 +8,7 @@
 
 ### video-stream added
 
-```
+```json
 a["{
 \"msg\":\"added\",
 \"collection\":\"video-streams\",
@@ -113,7 +113,7 @@ a["{
 
 ### userShareWebcam
 
-```
+```json
 ["{
 \"msg\":\"method\",
 \"method\":\"userShareWebcam\",
