@@ -19,7 +19,7 @@ a["{
 
 ### start
 
-```
+```json
 {
 "id":"start",
 "type":"video",
