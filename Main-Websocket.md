@@ -33,3 +33,29 @@ When receiving the first `o` message over the websocket we need to send a connec
 ```
 
 Afterwards we'll be able to receive messages over the websocket.
+
+## Subscriptions
+
+The main websocket works using the publish-subscribe pattern, so before receiving anything you'll need to subscribe to the topics you want to receive updates for. The following message is used to subscribe to a topic:
+
+```json
+{
+  "msg": "sub",
+  "id": <RANDOM_ALPHANUMERIC_17>,
+  "name": <TOPIC_NAME>,
+  "params": <PARAMETER_LIST>,
+}
+```
+
+where `<RANDOM_ALPHANUMERIC_17>` is a string of length 17 filled with random alphanumeric characters, `<TOPIC_NAME>` is the name of the topic to subscribe to (for example `chat`, `presentation`, `voice`, ...) and `<PARAMETER_LIST>` is a list of JSON formats that are rarely used to modify the subscription (for example when subscribing to a private chat using the `chat` topic to subscribe to a specific chat group ID only).
+
+After subscribing you'll receive the object associated with the given topic.
+For example subscribing to `chat` would send all chat-related messages (chat messages, ...) over the web socket.
+
+## Where to find the topics, message format?
+
+Since this is just a short documentation on how to work with the main websocket, we won't list all messages and all topics.
+Instead you should use the Chrome development tools to read the websocket messages when using the official BBB web app.
+That way you'll see all the messages and topics the web app subscribes to and receives.
+
+Alternatively you may take a look into the source code of the main websocket that is located under `lib/src/connect/meeting/main_websocket`.
