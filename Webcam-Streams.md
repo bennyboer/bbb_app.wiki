@@ -10,10 +10,16 @@
 
 ```json
 a["{
-\"msg\":\"added\",
-\"collection\":\"video-streams\",
-\"id\":\"someRandomString\",
-\"fields\":{\"deviceId\":\"xxx\",\"meetingId\":\"<MEETING_ID>\",\"userId\":\"xxx\",\"stream\":\"<STREAM_ID>\",\"name\":\"Bob\"}
+  \"msg\":\"added\",
+  \"collection\":\"video-streams\",
+  \"id\":\"<ID>\",
+  \"fields\":{
+    \"deviceId\":\"<DEVICE_ID>\",
+    \"meetingId\":\"<MEETING_ID>\",
+    \"userId\":\"<INTERNAL_USER_ID>\",
+    \"stream\":\"<STREAM_ID>\",
+    \"name\":\"<USERNAME>\"
+  }
 }"]
 ```
 
@@ -21,17 +27,17 @@ a["{
 
 ```json
 {
-"id":"start",
-"type":"video",
-"cameraId":"<STREAM_ID>",
-"role":"viewer",
-"sdpOffer":"SDP offer string",
-"meetingId":"<MEETING_ID>",
-"voiceBridge":"12345",
-"userId":"xxx",
-"userName":"Alice",
-"bitrate":200,
-"record":true
+  "id":"start",
+  "type":"video",
+  "cameraId":"<STREAM_ID>",
+  "role":"viewer",
+  "sdpOffer":"<SDP_OFFER>",
+  "meetingId":"<MEETING_ID>",
+  "voiceBridge":"<VOICE_BRIDGE>",
+  "userId":"<INTERNAL_USER_ID>",
+  "userName":"<USERNAME>",
+  "bitrate":200,
+  "record":true
 }
 ```
 
@@ -39,12 +45,12 @@ a["{
 
 ```json
 {
-"connectionId":123,
-"type":"video",
-"role":"viewer",
-"id":"startResponse",
-"cameraId":"<STREAM_ID>",
-"sdpAnswer":"SDP answer string"
+  "connectionId":<CONNECTION_ID>,
+  "type":"video",
+  "role":"viewer",
+  "id":"startResponse",
+  "cameraId":"<STREAM_ID>",
+  "sdpAnswer":"<SDP_ANSWER>"
 }
 ```
 
@@ -52,11 +58,11 @@ a["{
 
 ```json
 {
-"connectionId":123,
-"type":"video",
-"role":"viewer",
-"id":"playStart",
-"cameraId":"<STREAM_ID>"
+  "connectionId":<CONNECTION_ID>,
+  "type":"video",
+  "role":"viewer",
+  "id":"playStart",
+  "cameraId":"<STREAM_ID>"
 }
 ```
 
