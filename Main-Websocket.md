@@ -18,7 +18,7 @@ There are some exceptions to this rule:
 
 When receiving the first `o` message over the websocket we need to send a connect message of the following format to complete the connection procedure:
 
-```
+```json
 {
   "msg": "connect",
   "version": "1",
