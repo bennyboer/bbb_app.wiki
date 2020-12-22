@@ -83,5 +83,12 @@ a["{
 ### startResponse
 
 ```json
-
+{
+  "connectionId":123,
+  "type":"screenshare",
+  "role":"send",
+  "id":"startResponse",
+  "response":"accepted",
+  "sdpAnswer":"SDP answer string"
+}
 ```
