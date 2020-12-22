@@ -66,7 +66,18 @@ a["{
 ### start
 
 ```json
-
+{
+  "id":"start",
+  "type":"screenshare",
+  "role":"send",
+  "internalMeetingId":"<MEETING_ID>",
+  "voiceBridge":"12345",
+  "callerName":"<INTERNAL_USER_ID>",
+  "sdpOffer":"SDP offer string",
+  "vh":1235,
+  "vw":2195,
+  "userName":"Alice"
+}
 ```
 
 ### startResponse
