@@ -45,7 +45,14 @@ a["{
 ### startResponse
 
 ```json
-
+{
+  "connectionId":17,
+  "type":"screenshare",
+  "role":"recv",
+  "id":"startResponse",
+  "response":"accepted",
+  "sdpAnswer":"SDP answer string"
+}
 ```
 
 # Outgoing Screenshare Streams
