@@ -12,16 +12,16 @@
 a["{
   \"msg\":\"added\",
   \"collection\":\"screenshare\",
-  \"id\":\"someRandomString\",
+  \"id\":\"<ID>\",
   \"fields\":{
     \"meetingId\":\"<MEETING_ID>\",
     \"screenshare\":{
-      \"voiceConf\":\"12345\",
-      \"screenshareConf\":\"67890\",
-      \"stream\":\"someString\",
-      \"vidWidth\":2176,
-      \"vidHeight\":1224,
-      \"timestamp\":\"1608641957232\"
+      \"voiceConf\":\"<VOICE_CONF>\",
+      \"screenshareConf\":\"<SCREENSHARE_CONF>\",
+      \"stream\":\"<STREAM>\",
+      \"vidWidth\":<WIDTH>,
+      \"vidHeight\":<HEIGHT>,
+      \"timestamp\":\"<TIMESTAMP>\"
     }
   }
 }"]
@@ -35,10 +35,10 @@ a["{
   "type":"screenshare",
   "role":"recv",
   "internalMeetingId":"<MEETING_ID>",
-  "voiceBridge":"12345",
+  "voiceBridge":"<VOICE_BRIDGE>",
   "callerName":"<INTERNAL_USER_ID>",
-  "sdpOffer":"SDP offer string",
-  "userName":"Bob"
+  "sdpOffer":"<SDP_OFFER>",
+  "userName":"<USERNAME>"
 }
 ```
 
@@ -46,12 +46,12 @@ a["{
 
 ```json
 {
-  "connectionId":123,
+  "connectionId":<CONNECTION_ID>,
   "type":"screenshare",
   "role":"recv",
   "id":"startResponse",
   "response":"accepted",
-  "sdpAnswer":"SDP answer string"
+  "sdpAnswer":"<SDP_ANSWER>"
 }
 ```
 
@@ -71,12 +71,12 @@ a["{
   "type":"screenshare",
   "role":"send",
   "internalMeetingId":"<MEETING_ID>",
-  "voiceBridge":"12345",
+  "voiceBridge":"<VOICE_BRIDGE>",
   "callerName":"<INTERNAL_USER_ID>",
-  "sdpOffer":"SDP offer string",
-  "vh":1235,
-  "vw":2195,
-  "userName":"Alice"
+  "sdpOffer":"<SDP_OFFER>",
+  "vh":<HEIGHT>,
+  "vw":<WIDTH>,
+  "userName":"<USERNAME>"
 }
 ```
 
@@ -84,11 +84,11 @@ a["{
 
 ```json
 {
-  "connectionId":123,
+  "connectionId":<CONNECTION_ID>,
   "type":"screenshare",
   "role":"send",
   "id":"startResponse",
   "response":"accepted",
-  "sdpAnswer":"SDP answer string"
+  "sdpAnswer":"<SDP_ANSWER>"
 }
 ```
