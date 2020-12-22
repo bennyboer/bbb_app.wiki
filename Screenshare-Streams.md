@@ -46,7 +46,7 @@ a["{
 
 ```json
 {
-  "connectionId":17,
+  "connectionId":123,
   "type":"screenshare",
   "role":"recv",
   "id":"startResponse",
