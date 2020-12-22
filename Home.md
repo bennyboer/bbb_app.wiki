@@ -6,5 +6,6 @@ In this wiki we provide an API documentation for the BBB Server. We created this
 
 ## Contents
 
+- [Main Websocket](https://github.com/bennyboer/bbb_app/wiki/Main-Websocket)
 - [Webcam Streams](https://github.com/bennyboer/bbb_app/wiki/Webcam-Streams)
 - [Screenshare Streams](https://github.com/bennyboer/bbb_app/wiki/Screenshare-Streams)
