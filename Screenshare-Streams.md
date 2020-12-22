@@ -30,7 +30,16 @@ a["{
 ### start
 
 ```json
-
+{
+"id":"start",
+"type":"screenshare",
+"role":"recv",
+"internalMeetingId":"<MEETING_ID>",
+"voiceBridge":"12345",
+"callerName":"<INTERNAL_USER_ID>",
+"sdpOffer":"SDP offer string",
+"userName":"Bob"
+}
 ```
 
 ### startResponse
