@@ -12,7 +12,13 @@ The messages sent and received over the websocket are simple JSON-formatted text
 
 There are some exceptions to this rule:
 - The first message incoming over the `onMessage` callback of the websocket is always just a single `o` character signalling that the websocket is ready -> we need to send a connect message to finally finish the connecting procedure (see section [connect message](#connect-message))
-- All incoming message except the first `o` message are prefixed with `a[` and end with `]` (we simply trim that part from the rest of the message to get a JSON string)
+- All incoming message except the first `o` message are prefixed with `a` (we simply trim that part from the rest of the message to get a JSON list with all messages: for example `a[{...}, {...}, ...]`
+
+### Send messages
+
+When sending a message you need to add an `id` attribute to each sent JSON with a counter as value that is incremented on each sent message.
+So when looking at the [connect message](#connect-message) example you'll need to append an `id` attribute with 1 (for example) as value.
+Afterwards increment the counter by 1 for the next message.
 
 ### Connect message
 
