@@ -1,1 +1,3 @@
 - [x] Bringing the App on the app store!
+- [ ] Stabilizing current features with `0.2.6` (Especially Audio!)
+- [ ] Breakout rooms and other missing features
